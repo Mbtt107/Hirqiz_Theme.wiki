@@ -28,10 +28,10 @@ Türünün tek örneği olan bu sistem yalnızca bu temada mevcut olup şahsımc
 Footer kısmına eklenen dörtlü bir blok düzeni. Sağdaki üçü Çevrimiçi İstatistikleri, En Yeni Üyeler ve Bu sayfayı paylaş widgeti olmakla beraber soldaki blok forum tanıtımı yapmak için ayrılmıştır. Bu bloğun içindeki metni dilediğiniz şekilde Hırqız Addon ayarlarından düzenleyebilirsiniz.
 
 ## Özelleştirmeler:
--Hırqız Resize
--Hırqız Sözler
--Hırqız Yapışkan Header
--Hırqız Sidebar Kontrolleri
+- Hırqız Resize
+- Hırqız Sözler
+- Hırqız Yapışkan Header
+- Hırqız Sidebar Kontrolleri
 	- Sidebar Kırma Aç/Kapa Seçeneği
 	- Sidebar Sağa/Sola Alma Seçeneği
 	- Yapışkan Sidebar Aç/Kapa Seçeneği (aynı zamanda üstten boşluk ayarı da yapabilirsiniz)
